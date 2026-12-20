@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account &amp; Data Deletion — Ledger Nest</title>
+  <style>
+    :root {
+      --bg: #f4f7f5;
+      --surface: #ffffff;
+      --primary: #0f5f47;
+      --primary-light: #e6f3ee;
+      --danger: #b3261e;
+      --danger-light: #fdecec;
+      --text: #16221e;
+      --muted: #52635d;
+      --border: #d7e2dd;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+    }
+    .container {
+      max-width: 780px;
+      margin: 32px auto;
+      padding: 0 20px 48px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 36px;
+      box-shadow: 0 6px 24px rgba(15, 95, 71, 0.06);
+    }
+    @media (max-width: 600px) {
+      .card { padding: 22px 18px; }
+    }
+    .top-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      color: var(--primary);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+      color: var(--primary);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 22px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      margin-top: 26px;
+      margin-bottom: 8px;
+      font-size: 19px;
+      color: var(--primary);
+    }
+    .cta-box {
+      background: var(--danger-light);
+      border: 1px solid #f4c7c4;
+      border-radius: 14px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+    .cta-button {
+      display: inline-block;
+      margin-top: 10px;
+      background: var(--danger);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-size: 15px;
+    }
+    .cta-button:hover { opacity: 0.92; }
+    ol, ul { padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--primary); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <a class="top-link" href="./index.html">&larr; Ledger Nest Policy Hub</a>
+      <h1>Account &amp; Data Deletion Request</h1>
+      <div class="meta">
+        <strong>App Name:</strong> Ledger Nest &nbsp;|&nbsp;
+        <strong>Package ID:</strong> com.aistudio.merakhata.khtpkr &nbsp;|&nbsp;
+        <strong>Developer:</strong> Ledger Nest Support
+      </div>
+
+      <p>
+        You have the right to request permanent deletion of your <strong>Ledger Nest</strong> account and associated
+        cloud data at any time.
+      </p>
+
+      <h2>How to Request Account Deletion</h2>
+      <ol>
+        <li>Click the button below (or email <a href="mailto:shah2223555@gmail.com">shah2223555@gmail.com</a>) <strong>from the same Google email address</strong> you used to sign in to Ledger Nest.</li>
+        <li>Use the subject line: <strong>Account Deletion Request — Ledger Nest</strong>.</li>
+        <li>Include whether you want to delete your <strong>entire account and all cloud data</strong>, or only specific data (such as a store profile or chat history).</li>
+        <li>We will verify ownership and permanently delete your requested data within <strong>30 days</strong>, then send a confirmation email.</li>
+      </ol>
+
+      <div class="cta-box">
+        <strong>Send Deletion Email Request</strong><br />
+        <span style="font-size:14px;color:#5f2120;">
+          Please send this email from your registered Google account so we can verify your identity and prevent unauthorized deletion.
+        </span><br />
+        <a class="cta-button"
+           href="mailto:shah2223555@gmail.com?subject=Account%20Deletion%20Request%20-%20Ledger%20Nest&body=Please%20delete%20my%20Ledger%20Nest%20account%20and%20associated%20cloud%20data.%0A%0ARegistered%20Google%20Email%3A%20%0AOptional%20Mobile%20Number%3A%20%0ARequest%20Scope%20(Full%20Account%20%2F%20Partial%20Data)%3A%20Full%20Account">
+          Request Account Deletion via Email
+        </a>
+      </div>
+
+      <h2>What Data Gets Deleted</h2>
+      <ul>
+        <li>Your Firebase Authentication account record (Google sign-in link, email, UID).</li>
+        <li>Your cloud business profile, mobile number, parties, transactions, markup records, installments, expenses, and staff records stored under your account in Cloud Firestore.</li>
+        <li>Your owner storefront profile and catalog items.</li>
+        <li>Direct Owner&ndash;Staff team chat messages under your account.</li>
+      </ul>
+
+      <h2>What May Be Retained Temporarily or Locally</h2>
+      <ul>
+        <li><strong>Local Device Data:</strong> Offline ledger entries saved on your phone remain under your control until you clear app storage or uninstall Ledger Nest from your device.</li>
+        <li><strong>Shared Records With Another User:</strong> If you participated in a shared khata, store order, or customer payment claim with another business owner/customer, personal identifiers linked to your request are anonymized or removed as required while preserving the other party&rsquo;s legally required business accounting records.</li>
+        <li><strong>Backups &amp; Security Logs:</strong> Automated server security logs (if any) are automatically purged according to Google Firebase retention cycles, and no later than 90 days.</li>
+      </ul>
+
+      <h2>Optional Partial Data Deletion (Inside the App)</h2>
+      <p>
+        Before requesting full account deletion, you can also delete individual records directly inside Ledger Nest:
+        parties, transactions, expenses, store items, and accepted/rejected store orders.
+        You may also sign out anytime via <strong>Settings &rarr; Cloud &amp; Account &rarr; Sign Out Cloud Account</strong>.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

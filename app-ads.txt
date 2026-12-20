@@ -1,0 +1,3 @@
+# Official AdMob app-ads.txt for Ledger Nest (com.aistudio.merakhata.khtpkr)
+# Host this file at the root of your Developer Website domain, e.g. https://yourdomain.com/app-ads.txt
+google.com, pub-8826555375884226, DIRECT, f08c47fec0942fa0
